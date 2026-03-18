@@ -1,0 +1,41 @@
+### Python bytecode / cache
+__pycache__/
+*.py[cod]
+
+### Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+### Test / coverage outputs
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+
+### Packaging / distribution artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+### IDE / editor
+.idea/
+.vscode/
+*.iml
+
+### OS / misc
+.DS_Store
+
+### Local configuration / secrets
+.env
+.env.*
+*.log
+
+### Local databases
+*.sqlite3
+order_service.db
